@@ -1,0 +1,66 @@
+            
+            h1{
+                color: rgb(255, 255, 255);
+                text-align: center; 
+                background-color: rgb(19, 9, 9);
+                margin-top: 0%;
+            }
+            a{text-decoration: none;}
+            .skip{
+                position: fixed;
+                top:50px;
+                
+            }
+            .skip a:focus{
+                outline:2px solid blue;
+                
+            }
+
+            .menu a{
+                transition-duration: 2s;
+            }
+
+            li a:hover{background-color: rgb(247, 249, 245);
+            font-size: larger;
+            border-radius: 50%;
+                        
+            }
+            
+            
+            .menu{
+                list-style-type: none;
+                display: flex;
+                flex-direction: row;
+                             
+                padding-top: 5px;
+                background-color: rgb(221, 233, 241);
+                font-family: Arial, Helvetica, sans-serif;
+                color: antiquewhite;
+                justify-content: space-evenly;
+                flex:1;
+                text-align:center;
+                font-size: 120%;
+                
+            }
+            .ind{
+                border-style:double;
+                border-color: rgb(137, 137, 192);
+                border-radius: 25px;
+                padding: 5px;
+            }
+            .serv{
+                border-style:dashed;
+                border-color: blue;
+                border-radius: 25px;
+                padding: 5px;
+            }
+            body{background-color: rgb(220, 206, 234);}
+            
+            .gallery{
+                display:grid;
+                grid-template-columns: 250px 250px 250px;
+                margin-left: 10px;
+                }
+            .gallery div:nth-child(odd){
+                border:5px solid black;
+            }
